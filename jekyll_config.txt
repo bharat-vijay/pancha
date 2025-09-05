@@ -1,0 +1,34 @@
+# Site settings
+title: "Panchamahabhuta Kardia Analyzer"
+description: "FESI-APPI Framework for Constitutional Assessment using Kardia ECG Analysis"
+baseurl: ""
+url: "https://YOUR_USERNAME.github.io"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# Exclude from processing
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# Plugin settings
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+# Site navigation
+navigation:
+  - title: Home
+    url: /
+  - title: Framework
+    url: /docs/framework
+
+# Social links (optional)
+github_username: YOUR_USERNAME
+email: your.email@example.com
